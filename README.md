@@ -2,6 +2,8 @@
   <img src="assets/banner.svg" alt="Jayendra Singh — Robotics, Computer Vision, and Applied ML" width="100%">
 </p>
 
+<h3 align="center">Building robotics simulation-to-hardware pipelines, real-time vision, and applied ML tools</h3>
+
 <p align="center">
   <a href="https://huggingface.co/Jayendra16">
     <img src="https://img.shields.io/badge/Hugging_Face-Jayendra16-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face">
@@ -16,57 +18,38 @@
 
 ---
 
-### About Me
+### Selected Work
 
-Engineering student from India building **robotics simulation-to-hardware systems, real-time perception pipelines, and applied ML tooling**. Currently focused on **ROS 2**, **Gazebo**, **computer vision**, and **open-source robotics contributions**.
-
----
-
-### Core Engineering Stack
-
-<table>
-  <tr>
-    <td valign="top" width="33%">
-      <strong>Robotics &amp; Simulation</strong><br><br>
-      <img src="https://img.shields.io/badge/ROS_2-Humble_%2F_Jazzy-22314E?style=flat-square&logo=ros&logoColor=white" alt="ROS 2"><br>
-      <img src="https://img.shields.io/badge/Gazebo-Harmonic-F58220?style=flat-square&logo=gazebo&logoColor=white" alt="Gazebo"><br>
-      <img src="https://img.shields.io/badge/Docker-Containers-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
-    </td>
-    <td valign="top" width="33%">
-      <strong>Vision &amp; Applied ML</strong><br><br>
-      <img src="https://img.shields.io/badge/OpenCV-Perception-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV"><br>
-      <img src="https://img.shields.io/badge/TensorFlow-Keras-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow"><br>
-      <img src="https://img.shields.io/badge/LangGraph-Agents-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangGraph">
-    </td>
-    <td valign="top" width="34%">
-      <strong>Languages &amp; Tooling</strong><br><br>
-      <img src="https://img.shields.io/badge/Python-3.10+-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"><br>
-      <img src="https://img.shields.io/badge/C++-Systems-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++"><br>
-      <img src="https://img.shields.io/badge/pytest-CI_%26_Testing-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="pytest">
-    </td>
-  </tr>
-</table>
-
----
-
-### Selected Projects
-
-| Project | Summary | Stack | Live / Code |
+| Project | What It Does | Proof / Highlights | Links |
 | :--- | :--- | :--- | :--- |
-| **ResearchMind** | Sequential 4-stage multi-agent research pipeline (Search → Scrape → Write → Critique) with Streamlit UI, CLI runner, and unit tests | `Python` `LangGraph` `Groq` `Streamlit` | [Repo](https://github.com/16jayendrasingh-star/Multi-agent-RAG) · [Live App](https://multi-agent-rag-by-jayendra.streamlit.app/) |
-| **Real-Time Digit Classifier** | MNIST CNN with color-space inversion preprocessing, standalone Gradio inference server, and error analysis notebook | `TensorFlow` `Gradio` `Pillow` `pytest` | [Repo](https://github.com/16jayendrasingh-star/Real-Time-Digit-Classifier) · [HF Space](https://huggingface.co/spaces/Jayendra16/Real-Time-Digit-Classifier) |
-| **Breeze Weather** | Modular vanilla ES6 weather dashboard with OpenWeatherMap integration, geolocation, and HTML5 Canvas particle animations | `HTML5` `CSS3` `ES6` `Node Test` | [Repo](https://github.com/16jayendrasingh-star/Waetherapp2) |
+| **ResearchMind** | 4-stage multi-agent web research workflow (`Search → Scrape → Write → Critique`) | Streamlit BYOK UI + CLI runner + **8 unit tests** | [Code](https://github.com/16jayendrasingh-star/Multi-agent-RAG) · [Live](https://multi-agent-rag-by-jayendra.streamlit.app/) |
+| **Real-Time Digit Classifier** | MNIST CNN with polarity-inversion preprocessing & standalone Gradio server | **99.12% test accuracy** (10k images), curves & confusion matrix | [Code](https://github.com/16jayendrasingh-star/Real-Time-Digit-Classifier) · [Space](https://huggingface.co/spaces/Jayendra16/Real-Time-Digit-Classifier) |
+| **Breeze Weather** | Zero-dependency ES6 weather dashboard with ~60fps canvas weather particles | Modular `css/` + `js/`, `localStorage` keys, Node tests | [Code](https://github.com/16jayendrasingh-star/Waetherapp2) |
 
 <!-- Uncomment once your ROS 2 drone swarm repository is public:
-| **Pluto Swarm Framework** | ROS 2 Jazzy multi-quadrotor sim & real-hardware framework with 6-DoF physics, D455 ArUco perception, CBS+ planner, failsafe supervisor & ~500 tests | `ROS 2` `Gazebo` `OpenCV` `Docker` | [Repo](https://github.com/16jayendrasingh-star/pluto-swarm-sim-main) |
+| **Pluto Swarm Framework** | ROS 2 Jazzy multi-quadrotor sim & real-hardware framework (Gazebo Harmonic, RealSense D455 ArUco, CBS+ planner, failsafe supervisor) | Sim + real indoor flights, **~500 tests** | [Code](https://github.com/16jayendrasingh-star/pluto-swarm-sim-main) |
 -->
 
 ---
 
-### Open-Source Focus
+### Stack
 
-- Exploring robotics simulation, dependency tooling, and container reproducibility (following **JdeRobot / RoboticsAcademy**).
+**Robotics & Simulation:** `ROS 2 (Humble / Jazzy)` · `Gazebo Harmonic` · `PyBullet` · `Docker`  
+**Vision & ML:** `OpenCV` · `ArUco / RealSense D455` · `TensorFlow / Keras` · `LangChain / LangGraph`  
+**Core:** `Python` · `C++` · `Linux` · `Git` · `pytest`
 
-<!-- Replace the line above with direct links once your PRs are open/merged, e.g.:
-- **[JdeRobot/RoboticsAcademy#XXXX](https://github.com/JdeRobot/RoboticsAcademy/pull/XXXX)** — Description of merged fix
+---
+
+### Open Source
+
+- Focused on robotics simulation, dependency packaging, and container tooling (following **JdeRobot / RoboticsAcademy**).
+
+<!-- Replace with direct links as you open and merge PRs:
+- **[JdeRobot/RoboticsAcademy#XXXX](https://github.com/JdeRobot/RoboticsAcademy/pull/XXXX)** — Brief description
+-->
+
+<!-- Uncomment once you have a steady contribution streak:
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=16jayendrasingh-star&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
 -->
