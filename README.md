@@ -8,6 +8,9 @@
   <a href="https://huggingface.co/Jayendra16">
     <img src="https://img.shields.io/badge/Hugging_Face-Jayendra16-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face">
   </a>
+  <a href="https://www.linkedin.com/in/16jayendrasingh/">
+    <img src="https://img.shields.io/badge/LinkedIn-16jayendrasingh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
   <a href="mailto:16jayendrasingh@gmail.com">
     <img src="https://img.shields.io/badge/Email-16jayendrasingh%40gmail.com-0D9488?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
   </a>
@@ -24,7 +27,7 @@
 | :--- | :--- | :--- | :--- |
 | **ResearchMind** | 4-stage multi-agent web research workflow (`Search → Scrape → Write → Critique`) | Streamlit BYOK UI + CLI runner + **8 unit tests** | [Code](https://github.com/16jayendrasingh-star/Multi-agent-RAG) · [Live](https://multi-agent-rag-by-jayendra.streamlit.app/) |
 | **Real-Time Digit Classifier** | MNIST CNN with polarity-inversion preprocessing & standalone Gradio server | **99.12% test accuracy** (10k images), curves & confusion matrix | [Code](https://github.com/16jayendrasingh-star/Real-Time-Digit-Classifier) · [Space](https://huggingface.co/spaces/Jayendra16/Real-Time-Digit-Classifier) |
-| **Breeze Weather** | Zero-dependency ES6 weather dashboard with ~60fps canvas weather particles | Modular `css/` + `js/`, `localStorage` keys, Node tests | [Code](https://github.com/16jayendrasingh-star/breeze-weather-app) |
+| **Breeze Weather** | Zero-dependency ES6 weather dashboard with ~60fps canvas weather particles | Modular `css/` + `js/`, `localStorage` keys, Node tests | [Code](https://github.com/16jayendrasingh-star/breeze-weather-app) <!-- · [Live](https://16jayendrasingh-star.github.io/breeze-weather-app/) --> |
 
 <!-- Uncomment once your ROS 2 drone swarm repository is public:
 | **Pluto Swarm Framework** | ROS 2 Jazzy multi-quadrotor sim & real-hardware framework (Gazebo Harmonic, RealSense D455 ArUco, CBS+ planner, failsafe supervisor) | Sim + real indoor flights, **~500 tests** | [Code](https://github.com/16jayendrasingh-star/pluto-swarm-sim-main) |
@@ -42,7 +45,8 @@
 
 ### Open Source
 
-- Focused on robotics simulation, dependency packaging, and container tooling (following **JdeRobot / RoboticsAcademy**).
+- **[JdeRobot/RoboticsAcademy#4225](https://github.com/JdeRobot/RoboticsAcademy/issues/4225)** — Reported `cpp-ros2` starter template compilation errors (undeclared `timer_` member and missing `std::chrono_literals`).
+- **[JdeRobot/jderobot-commsmanager#8](https://github.com/JdeRobot/jderobot-commsmanager/issues/8)** — Reported `unsubscribe()` / `subscribeOnce()` listener-removal bugs with a standalone Node.js reproduction.
 
 <!-- Replace with direct links as you open and merge PRs:
 - **[JdeRobot/RoboticsAcademy#XXXX](https://github.com/JdeRobot/RoboticsAcademy/pull/XXXX)** — Brief description
