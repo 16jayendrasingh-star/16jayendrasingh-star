@@ -25,13 +25,10 @@
 
 | Project | What It Does | Proof / Highlights | Links |
 | :--- | :--- | :--- | :--- |
+| **Pluto Swarm Framework** | ROS 2 Jazzy multi-quadrotor sim & real-hardware framework (Gazebo Harmonic, RealSense D455 ArUco, CBS+ planner, failsafe supervisor) | Sim + real indoor flights, **~500 tests** | [Code](https://github.com/16jayendrasingh-star/pluto-swarm-sim-main) |
 | **ResearchMind** | 4-stage multi-agent web research workflow (`Search → Scrape → Write → Critique`) | Streamlit BYOK UI + CLI runner + **8 unit tests** | [Code](https://github.com/16jayendrasingh-star/Multi-agent-RAG) · [Live](https://multi-agent-rag-by-jayendra.streamlit.app/) |
 | **Real-Time Digit Classifier** | MNIST CNN with polarity-inversion preprocessing & standalone Gradio server | **99.12% test accuracy** (10k images), curves & confusion matrix | [Code](https://github.com/16jayendrasingh-star/Real-Time-Digit-Classifier) · [Space](https://huggingface.co/spaces/Jayendra16/Real-Time-Digit-Classifier) |
 | **Breeze Weather** | Zero-dependency ES6 weather dashboard with ~60fps canvas weather particles | Modular `css/` + `js/`, `localStorage` keys, Node tests | [Code](https://github.com/16jayendrasingh-star/breeze-weather-app) · [Live](https://16jayendrasingh-star.github.io/breeze-weather-app/) |
-
-<!-- Uncomment once your ROS 2 drone swarm repository is public:
-| **Pluto Swarm Framework** | ROS 2 Jazzy multi-quadrotor sim & real-hardware framework (Gazebo Harmonic, RealSense D455 ArUco, CBS+ planner, failsafe supervisor) | Sim + real indoor flights, **~500 tests** | [Code](https://github.com/16jayendrasingh-star/pluto-swarm-sim-main) |
--->
 
 ---
 
