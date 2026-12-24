@@ -42,6 +42,7 @@
 
 ### Open Source
 
+- **[ArduPilot/pymavlink#1389](https://github.com/ArduPilot/pymavlink/pull/1389)** *(merged)* — Fixed trailing-zero stripping in `tools/extract_parms.py` (hex integers, scientific notation, and `0x0` `IndexError`) and added unit tests.
 - **[JdeRobot/RoboticsAcademy#4225](https://github.com/JdeRobot/RoboticsAcademy/issues/4225)** — Reported `cpp-ros2` starter template compilation errors (undeclared `timer_` member and missing `std::chrono_literals`).
 - **[JdeRobot/jderobot-commsmanager#8](https://github.com/JdeRobot/jderobot-commsmanager/issues/8)** — Reported `unsubscribe()` / `subscribeOnce()` listener-removal bugs with a standalone Node.js reproduction.
 
