@@ -21,6 +21,12 @@
 
 ---
 
+### About Me
+
+I'm an engineering student in India focused on robotics, simulation-to-hardware systems, computer vision, and applied ML. I enjoy taking systems end-to-end — from Gazebo simulation and multi-agent planning to real indoor quadrotor flights — and hunting down subtle bugs in open-source robotics tooling like **ArduPilot** (`pymavlink`, `MAVProxy`) and **JdeRobot**. Most of my work lives in Python and C++, backed by focused regression tests.
+
+---
+
 ### Selected Work
 
 | Project | What It Does | Proof / Highlights | Links |
@@ -34,7 +40,7 @@
 
 ### Stack
 
-**Robotics & Simulation:** `ROS 2 (Humble / Jazzy)` · `Gazebo Harmonic` · `PyBullet` · `Docker`  
+**Robotics & Simulation:** `ROS 2 (Humble / Jazzy)` · `Gazebo Harmonic` · `PyBullet` · `MAVLink / pymavlink` · `Docker`  
 **Vision & ML:** `OpenCV` · `ArUco / RealSense D455` · `TensorFlow / Keras` · `LangChain / LangGraph`  
 **Core:** `Python` · `C++` · `Linux` · `Git` · `pytest`
 
@@ -42,9 +48,12 @@
 
 ### Open Source
 
+- **[ArduPilot/MAVProxy#1841](https://github.com/ArduPilot/MAVProxy/pull/1841)** *(merged)* — Fixed `MISSION_ITEM_INT` altitude scaling in `mavproxy_wp.get_loc()` (preventing a 100× altitude drop on `wp split`) and added unit tests.
 - **[ArduPilot/pymavlink#1389](https://github.com/ArduPilot/pymavlink/pull/1389)** *(merged)* — Fixed trailing-zero stripping in `tools/extract_parms.py` (hex integers, scientific notation, and `0x0` `IndexError`) and added unit tests.
-- **[JdeRobot/RoboticsAcademy#4225](https://github.com/JdeRobot/RoboticsAcademy/issues/4225)** — Reported `cpp-ros2` starter template compilation errors (undeclared `timer_` member and missing `std::chrono_literals`).
-- **[JdeRobot/jderobot-commsmanager#8](https://github.com/JdeRobot/jderobot-commsmanager/issues/8)** — Reported `unsubscribe()` / `subscribeOnce()` listener-removal bugs with a standalone Node.js reproduction.
+- **[ArduPilot/MAVProxy#1850](https://github.com/ArduPilot/MAVProxy/pull/1850)** *(open)* — Fixed `SECURE_COMMAND` reply replay/operation validation, `GET_PUBLIC_KEYS` offset indexing, 32-byte key validation, and the 4-key payload limit with regression tests.
+- **[ArduPilot/pymavlink#1410](https://github.com/ArduPilot/pymavlink/pull/1410)** *(open)* — Prevented out-of-bounds reads on truncated `FMT` records in `dfindexer/dfindexer.c` with regression tests.
+- **[JdeRobot/RoboticsAcademy#4225](https://github.com/JdeRobot/RoboticsAcademy/issues/4225)** *(closed)* — Reported `cpp-ros2` starter template compilation errors (undeclared `timer_` member and missing `std::chrono_literals`).
+- **[JdeRobot/jderobot-commsmanager#8](https://github.com/JdeRobot/jderobot-commsmanager/issues/8)** *(open)* — Reported `unsubscribe()` / `subscribeOnce()` listener-removal bugs with a standalone Node.js reproduction.
 
 <!-- Replace with direct links as you open and merge PRs:
 - **[JdeRobot/RoboticsAcademy#XXXX](https://github.com/JdeRobot/RoboticsAcademy/pull/XXXX)** — Brief description
