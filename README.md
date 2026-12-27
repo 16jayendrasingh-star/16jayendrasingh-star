@@ -6,16 +6,16 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/16jayendrasingh/">
-    <img src="https://img.shields.io/badge/LinkedIn-16jayendrasingh-0F172A?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" />
+    <img src="assets/badges/linkedin.svg" alt="LinkedIn" height="28" />
   </a>
   <a href="https://huggingface.co/Jayendra16">
-    <img src="https://img.shields.io/badge/Hugging_Face-Jayendra16-0F172A?style=for-the-badge&logo=huggingface&logoColor=FFD21E" alt="Hugging Face" />
+    <img src="assets/badges/huggingface.svg" alt="Hugging Face" height="28" />
   </a>
   <a href="mailto:16jayendrasingh@gmail.com">
-    <img src="https://img.shields.io/badge/Email-16jayendrasingh%40gmail.com-0D9488?style=for-the-badge&logo=gmail&logoColor=FFFFFF" alt="Email" />
+    <img src="assets/badges/email.svg" alt="Email" height="28" />
   </a>
   <a href="https://github.com/16jayendrasingh-star?tab=repositories">
-    <img src="https://img.shields.io/badge/GitHub-All_Repositories-1E293B?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="All Repositories" />
+    <img src="assets/badges/github.svg" alt="All Repositories" height="28" />
   </a>
 </p>
 
@@ -42,12 +42,12 @@ Engineering undergraduate in India working at the intersection of **robotics**, 
 
 | Reference | Status | Contribution |
 | :--- | :---: | :--- |
-| **[ArduPilot/MAVProxy #1841](https://github.com/ArduPilot/MAVProxy/pull/1841)** | ![Merged](https://img.shields.io/badge/merged-059669?style=flat-square) | Fixed `MISSION_ITEM_INT` altitude scaling in `mavproxy_wp.get_loc()` (preventing a 100× altitude drop on `wp split`) + unit tests. |
-| **[ArduPilot/pymavlink #1389](https://github.com/ArduPilot/pymavlink/pull/1389)** | ![Merged](https://img.shields.io/badge/merged-059669?style=flat-square) | Fixed trailing-zero stripping in `tools/extract_parms.py` (hex integers, scientific notation, `0x0` `IndexError`) + unit tests. |
-| **[ArduPilot/MAVProxy #1850](https://github.com/ArduPilot/MAVProxy/pull/1850)** | ![Open](https://img.shields.io/badge/open-0284C7?style=flat-square) | Fixed `SECURE_COMMAND` reply validation, `GET_PUBLIC_KEYS` offset indexing, 32-byte key check, and 4-key payload limit + regression tests. |
-| **[ArduPilot/pymavlink #1410](https://github.com/ArduPilot/pymavlink/pull/1410)** | ![Open](https://img.shields.io/badge/open-0284C7?style=flat-square) | Prevented out-of-bounds reads on truncated `FMT` records in `dfindexer/dfindexer.c` + regression tests. |
-| **[JdeRobot/RoboticsAcademy #4225](https://github.com/JdeRobot/RoboticsAcademy/issues/4225)** | ![Closed](https://img.shields.io/badge/closed-64748B?style=flat-square) | Reported `cpp-ros2` starter template compile errors (undeclared `timer_` member and missing `std::chrono_literals`). |
-| **[JdeRobot/jderobot-commsmanager #8](https://github.com/JdeRobot/jderobot-commsmanager/issues/8)** | ![Open](https://img.shields.io/badge/open-0284C7?style=flat-square) | Reported `unsubscribe()` / `subscribeOnce()` listener-removal bugs with a standalone Node.js reproduction. |
+| **[ArduPilot/MAVProxy #1841](https://github.com/ArduPilot/MAVProxy/pull/1841)** | <img src="assets/badges/merged.svg" alt="merged" height="20" /> | Fixed `MISSION_ITEM_INT` altitude scaling in `mavproxy_wp.get_loc()` (preventing a 100× altitude drop on `wp split`) + unit tests. |
+| **[ArduPilot/pymavlink #1389](https://github.com/ArduPilot/pymavlink/pull/1389)** | <img src="assets/badges/merged.svg" alt="merged" height="20" /> | Fixed trailing-zero stripping in `tools/extract_parms.py` (hex integers, scientific notation, `0x0` `IndexError`) + unit tests. |
+| **[ArduPilot/MAVProxy #1850](https://github.com/ArduPilot/MAVProxy/pull/1850)** | <img src="assets/badges/open.svg" alt="open" height="20" /> | Fixed `SECURE_COMMAND` reply validation, `GET_PUBLIC_KEYS` offset indexing, 32-byte key check, and 4-key payload limit + regression tests. |
+| **[ArduPilot/pymavlink #1410](https://github.com/ArduPilot/pymavlink/pull/1410)** | <img src="assets/badges/open.svg" alt="open" height="20" /> | Prevented out-of-bounds reads on truncated `FMT` records in `dfindexer/dfindexer.c` + regression tests. |
+| **[JdeRobot/RoboticsAcademy #4225](https://github.com/JdeRobot/RoboticsAcademy/issues/4225)** | <img src="assets/badges/closed.svg" alt="closed" height="20" /> | Reported `cpp-ros2` starter template compile errors (undeclared `timer_` member and missing `std::chrono_literals`). |
+| **[JdeRobot/jderobot-commsmanager #8](https://github.com/JdeRobot/jderobot-commsmanager/issues/8)** | <img src="assets/badges/open.svg" alt="open" height="20" /> | Reported `unsubscribe()` / `subscribeOnce()` listener-removal bugs with a standalone Node.js reproduction. |
 
 ---
 
