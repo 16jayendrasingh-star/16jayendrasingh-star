@@ -42,30 +42,11 @@ Engineering undergraduate in India working at the intersection of **robotics**, 
 
 ### Open Source
 
-#### Pull Requests
-
-| Reference | Status | Contribution |
-| :--- | :---: | :--- |
-| **[ArduPilot/MAVProxy #1850](https://github.com/ArduPilot/MAVProxy/pull/1850)** | <img src="assets/badges/merged.svg" alt="merged" height="20" /> | Fixed `SECURE_COMMAND` reply validation, `GET_PUBLIC_KEYS` offset indexing, 32-byte key check, and 4-key payload limit + regression tests. |
-| **[ArduPilot/MAVProxy #1841](https://github.com/ArduPilot/MAVProxy/pull/1841)** | <img src="assets/badges/merged.svg" alt="merged" height="20" /> | Fixed `MISSION_ITEM_INT` altitude scaling in `mavproxy_wp.get_loc()` (preventing a 100× altitude drop on `wp split`) + unit tests. |
-| **[ArduPilot/pymavlink #1414](https://github.com/ArduPilot/pymavlink/pull/1414)** | <img src="assets/badges/merged.svg" alt="merged" height="20" /> | Omitted tlog timestamps when `mavextract` converts `.log` files to `.bin` + regression tests. |
-| **[ArduPilot/pymavlink #1410](https://github.com/ArduPilot/pymavlink/pull/1410)** | <img src="assets/badges/merged.svg" alt="merged" height="20" /> | Prevented out-of-bounds reads on truncated `FMT` records in `dfindexer/dfindexer.c` + regression tests. |
-| **[ArduPilot/pymavlink #1389](https://github.com/ArduPilot/pymavlink/pull/1389)** | <img src="assets/badges/merged.svg" alt="merged" height="20" /> | Fixed trailing-zero stripping in `tools/extract_parms.py` (hex integers, scientific notation, `0x0` `IndexError`) + unit tests. |
-| **[ArduPilot/ardupilot #35937](https://github.com/ArduPilot/ardupilot/pull/35937)** | <img src="assets/badges/open.svg" alt="open" height="20" /> | `AP_DroneCAN`: keep `DUPLICATE_NODES` latched and NUL-terminate name. |
-| **[ArduPilot/ardupilot #35919](https://github.com/ArduPilot/ardupilot/pull/35919)** | <img src="assets/badges/open.svg" alt="open" height="20" /> | `AP_CheckFirmware`: fix double offset in `read_bootloader()`. |
-| **[ArduPilot/ardupilot #35918](https://github.com/ArduPilot/ardupilot/pull/35918)** | <img src="assets/badges/open.svg" alt="open" height="20" /> | `AC_Fence`: avoid semaphore leak loading `HOME_CIRCLE_INCLUSION` without home. |
-| **[AUTODIAL/AutoEIS #173](https://github.com/AUTODIAL/AutoEIS/pull/173)** | <img src="assets/badges/open.svg" alt="open" height="20" /> | Prevent balanced series-parallel networks from collapsing into a single component. |
-| **[AUTODIAL/AutoREC #36](https://github.com/AUTODIAL/AutoREC/pull/36)** | <img src="assets/badges/open.svg" alt="open" height="20" /> | Exclude unused circular buffer slots from row indexing. |
-| **[issp-center-dev/PHYSBO #167](https://github.com/issp-center-dev/PHYSBO/pull/167)** | <img src="assets/badges/open.svg" alt="open" height="20" /> | Prevent integer overflow in `min_max_scaling`. |
-| **[NIMS-DA/nimo #15](https://github.com/NIMS-DA/nimo/pull/15)** | <img src="assets/badges/open.svg" alt="open" height="20" /> | Reject candidate CSV rows whose width differs from the header. |
-
-#### Issues Reported
-
-| Reference | Status | Report |
-| :--- | :---: | :--- |
-| **[JdeRobot/RoboticsApplicationManager #327](https://github.com/JdeRobot/RoboticsApplicationManager/issues/327)** | <img src="assets/badges/closed.svg" alt="closed" height="20" /> | Reported `clean_enviroment()` deleting and recreating `/tmp` on `terminate_world` and `disconnect`. |
-| **[JdeRobot/jderobot-commsmanager #8](https://github.com/JdeRobot/jderobot-commsmanager/issues/8)** | <img src="assets/badges/closed.svg" alt="closed" height="20" /> | Reported `unsubscribe()` / `subscribeOnce()` listener-removal bugs with a standalone Node.js reproduction. |
-| **[JdeRobot/RoboticsAcademy #4225](https://github.com/JdeRobot/RoboticsAcademy/issues/4225)** | <img src="assets/badges/closed.svg" alt="closed" height="20" /> | Reported `cpp-ros2` starter template compile errors (undeclared `timer_` member and missing `std::chrono_literals`). |
+| Status | Contributions |
+| :---: | :--- |
+| <img src="assets/badges/merged.svg" alt="merged" height="20" /> | **ArduPilot/MAVProxy** [#1850](https://github.com/ArduPilot/MAVProxy/pull/1850), [#1841](https://github.com/ArduPilot/MAVProxy/pull/1841) · **ArduPilot/pymavlink** [#1414](https://github.com/ArduPilot/pymavlink/pull/1414), [#1410](https://github.com/ArduPilot/pymavlink/pull/1410), [#1389](https://github.com/ArduPilot/pymavlink/pull/1389) |
+| <img src="assets/badges/open.svg" alt="open" height="20" /> | **ArduPilot/ardupilot** [#35937](https://github.com/ArduPilot/ardupilot/pull/35937), [#35919](https://github.com/ArduPilot/ardupilot/pull/35919), [#35918](https://github.com/ArduPilot/ardupilot/pull/35918) · **AUTODIAL/AutoEIS** [#173](https://github.com/AUTODIAL/AutoEIS/pull/173) · **AUTODIAL/AutoREC** [#36](https://github.com/AUTODIAL/AutoREC/pull/36) · **PHYSBO** [#167](https://github.com/issp-center-dev/PHYSBO/pull/167) · **nimo** [#15](https://github.com/NIMS-DA/nimo/pull/15) |
+| <img src="assets/badges/closed.svg" alt="closed" height="20" /> | Issues: **JdeRobot/RoboticsApplicationManager** [#327](https://github.com/JdeRobot/RoboticsApplicationManager/issues/327) · **jderobot-commsmanager** [#8](https://github.com/JdeRobot/jderobot-commsmanager/issues/8) · **RoboticsAcademy** [#4225](https://github.com/JdeRobot/RoboticsAcademy/issues/4225) |
 
 ---
 
